@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8fb;
+  --foreground: #172033;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, sans-serif;
+}
+
+button, input, select, textarea { outline: none; }
+
+html[data-theme="dark"] {
+  --background: #0f172a;
+  --foreground: #e5e7eb;
+}
+
+html[data-theme="dark"] body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .bg-\[\#f4f6fa\],
+html[data-theme="dark"] .bg-\[\#eef2f7\],
+html[data-theme="dark"] .bg-\[\#f7f8fb\] {
+  background-color: #0f172a !important;
+}
+
+html[data-theme="dark"] .bg-white {
+  background-color: #172033 !important;
+}
+
+html[data-theme="dark"] .text-\[\#172a46\],
+html[data-theme="dark"] .text-slate-800,
+html[data-theme="dark"] .text-slate-700,
+html[data-theme="dark"] .text-slate-600 {
+  color: #e5e7eb !important;
+}
+
+html[data-theme="dark"] .text-slate-500,
+html[data-theme="dark"] .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .border-slate-200,
+html[data-theme="dark"] .border-slate-300,
+html[data-theme="dark"] .border-slate-100,
+html[data-theme="dark"] .divide-slate-200 {
+  border-color: #334155 !important;
+}
+
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-slate-100,
+html[data-theme="dark"] .bg-slate-200 {
+  background-color: #1e293b !important;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .bg-\[\#eaf0f7\] {
+  background-color: #1e293b !important;
+  color: #e5e7eb !important;
+}
+
+html[data-theme="dark"] .hover\:bg-slate-50:hover,
+html[data-theme="dark"] .hover\:bg-slate-100:hover {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+html[data-theme="dark"] header,
+html[data-theme="dark"] th,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] dt,
+html[data-theme="dark"] dd,
+html[data-theme="dark"] label,
+html[data-theme="dark"] td {
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] header .text-slate-500,
+html[data-theme="dark"] thead,
+html[data-theme="dark"] thead th,
+html[data-theme="dark"] .text-slate-300 {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background-color: #111827;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .announcement-comment {
+  background-color: #1e293b !important;
+  border: 1px solid #334155;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .announcement-comment input,
+html[data-theme="dark"] .announcement-comment button {
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .announcement-comment input::placeholder,
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #94a3b8;
+}
